@@ -1,0 +1,5 @@
+{
+  "_note": "Fallback numbers used when LeetCode or CodeChef cannot be reached. Edit freely. CodeChef values were read from the public profile; LeetCode is empty until you fill it in (or the workflow fetches it live).",
+  "leetcode": {"solved": null, "easy": null, "medium": null, "hard": null, "rating": null, "contests": null},
+  "codechef": {"rating": 1297, "highest": 1455, "stars": 1, "solved": 206, "contests": 47}
+}
